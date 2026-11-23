@@ -43,3 +43,4 @@ Thumbs.db
 # ===== 临时/备份 =====
 *.bak
 *~
+Assets/Scripts/PlayerPickFlashLight.cs.meta

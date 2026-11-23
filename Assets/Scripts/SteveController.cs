@@ -11,7 +11,8 @@ public class SteveController : MonoBehaviour
     public float jumpHeight;
     void Start()
     {
-        cc= GetComponent<CharacterController>();
+        Cursor.lockState = CursorLockMode.Locked;
+        cc = GetComponent<CharacterController>();
     }
     void Update()
     {
