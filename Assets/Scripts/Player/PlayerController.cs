@@ -1,13 +1,12 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-public class SteveController : MonoBehaviour
+public class PlayerController : MonoBehaviour
 {
     public float moveSpeed;
     public CharacterController cc;
     public float gravity;
     public float yVelocity;
-    public float mouseSentivtiy;
     public float jumpHeight;
     void Start()
     {
